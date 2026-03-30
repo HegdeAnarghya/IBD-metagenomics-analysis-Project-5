@@ -1,0 +1,23 @@
+# Data files (too large for GitHub)
+data/
+*.tsv.gz
+*.biom
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+
+# Results (reproducible from scripts)
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+
+# System
+.DS_Store
+Thumbs.db
+*.swp
